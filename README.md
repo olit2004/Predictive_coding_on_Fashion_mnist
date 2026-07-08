@@ -6,6 +6,9 @@ A pure **NumPy** implementation of a **Predictive Coding Network (PCN)** for ima
 
 Instead of standard backpropagation, this project implements predictive coding, where latent representations are first inferred by minimizing local prediction errors before the network updates its weights.
 
+it is based on the paper Introduction to Predictive Coding Networks for Machine Learning  by Mikko Stenlund [https://arxiv.org/abs/2506.06332]
+∗
+
 ## Features
 
 * Pure Python and NumPy implementation
