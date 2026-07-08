@@ -1,4 +1,4 @@
-Here's a concise, professional `README.md` suitable for GitHub.
+
 
 # Predictive Coding Network (PCN)
 
