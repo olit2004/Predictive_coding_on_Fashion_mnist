@@ -14,10 +14,7 @@ class PCNLearning:
 
     def update_generative_weights(self):
 
-        """
-        Algorithm 1
-        Lines 17-22
-        """
+
 
         for l in range(len(self.net.layers)):
 
